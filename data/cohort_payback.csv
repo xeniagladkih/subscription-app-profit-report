@@ -1,0 +1,40 @@
+channel,months_since_install,cumulative_net_revenue_per_payer,cac_per_payer
+Meta,0,7.9,52
+Meta,1,14.93,52
+Meta,2,21.19,52
+Meta,3,26.76,52
+Meta,4,31.71,52
+Meta,5,36.13,52
+Meta,6,40.05,52
+Meta,7,43.55,52
+Meta,8,46.66,52
+Meta,9,49.42,52
+Meta,10,51.89,52
+Meta,11,54.08,52
+Meta,12,56.03,52
+Apple Ads,0,8.2,48
+Apple Ads,1,15.58,48
+Apple Ads,2,22.22,48
+Apple Ads,3,28.2,48
+Apple Ads,4,33.58,48
+Apple Ads,5,38.42,48
+Apple Ads,6,42.78,48
+Apple Ads,7,46.7,48
+Apple Ads,8,50.23,48
+Apple Ads,9,53.41,48
+Apple Ads,10,56.27,48
+Apple Ads,11,58.84,48
+Apple Ads,12,61.16,48
+TikTok,0,7.6,55
+TikTok,1,13.22,55
+TikTok,2,17.39,55
+TikTok,3,20.47,55
+TikTok,4,22.74,55
+TikTok,5,24.43,55
+TikTok,6,25.68,55
+TikTok,7,26.6,55
+TikTok,8,27.29,55
+TikTok,9,27.79,55
+TikTok,10,28.17,55
+TikTok,11,28.44,55
+TikTok,12,28.65,55
